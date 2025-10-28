@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "975847013870",
+    "project_id": "comonfort-app",
+    "storage_bucket": "comonfort-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975847013870:android:0c7514f22f6fb77176a2ff",
+        "android_client_info": {
+          "package_name": "com.example.presidencia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYg4Fosetk8s-K_HQiILhlio-PcAJZg08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
